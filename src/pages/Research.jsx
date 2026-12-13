@@ -1,9 +1,8 @@
-import React from "react";
 import "./Research.css";
+import StepGrid from "../components/StepGrid";
+import TechnologyCard from "../components/TechnologyCard";
 
-import hybotronLogo from "../assets/hybotron_logo.png";
-import footerLogo from "../assets/footer_hybotron_logo.png";
-import researchHero from "../assets/research.jpg";
+import researchHero from "../assets/optimized/research.webp";
 
 const explorationCards = [
   {
@@ -175,259 +174,217 @@ const principles = [
   },
 ];
 
+const researchFlow = [
+  {
+    number: "01",
+    title: "QUESTION",
+    description: "Formulate the core inquiry based on practical human or environmental necessity.",
+  },
+  {
+    number: "02",
+    title: "UNDERSTAND",
+    description: "Analyze underlying problems, physics, algorithms and boundaries.",
+  },
+  {
+    number: "03",
+    title: "EXPLORE",
+    description: "Survey competing technologies, frameworks, research and paradigms.",
+  },
+  {
+    number: "04",
+    title: "EXPERIMENT",
+    description: "Synthesize code, devices, edge inference and lightweight prototypes.",
+  },
+  {
+    number: "05",
+    title: "BUILD",
+    description: "Engineer end-to-end integrated applications and hardware.",
+  },
+  {
+    number: "06",
+    title: "EVALUATE",
+    description: "Rigorously stress-test in controlled physical and real-world conditions.",
+  },
+  {
+    number: "07",
+    title: "IMPROVE",
+    description: "Iterate relentlessly on algorithms, efficiency, reliability and safety.",
+  },
+];
+
 function Research() {
   return (
-    <div className="research-page">
-
-      {/* ================= HEADER ================= */}
-      <header className="site-header">
-        <div className="header-container">
-
-          <a href="/" className="header-logo">
-            <img src={hybotronLogo} alt="Hybotron" />
-          </a>
-
-          <nav className="main-nav">
-            <a href="/">Home</a>
-            <a href="/about">About</a>
-            <a href="/technologies">Technologies</a>
-            <a href="/products">Products</a>
-            <a href="/research" className="active">
-              Research
-            </a>
-            <a href="/blog">Blog</a>
-          </nav>
-
-          <button className="header-support" aria-label="Support">
-            🎧
-          </button>
-
-        </div>
-      </header>
-
-      <main>
-
-        {/* ================= HERO ================= */}
-        <section className="research-hero">
-
-          <div className="research-hero-content">
-
+    <div className="res-page">
+      {/* ================= HERO ================= */}
+      <section className="page-hero">
+        <div className="container page-hero-grid">
+          <div data-reveal>
+            <span className="eyebrow">Research</span>
             <h1>
-              Exploring What
-              <br />
-              Technology Can
-              <br />
-              Become.
+              Exploring What Technology Can{" "}
+              <span className="text-accent">Become.</span>
             </h1>
 
-            <p>
+            <p className="page-hero-lead">
               Hybotron explores new technologies, algorithms, frameworks and
               scientific ideas to develop practical solutions for people,
               living beings and the environment.
             </p>
 
-            <blockquote>
+            <blockquote className="res-hero-quote">
               “Research begins with a question. Engineering turns discoveries
               into useful technology.”
             </blockquote>
 
-            <a href="/products" className="dark-button">
-              View Projects <span>→</span>
-            </a>
-
+            <div className="btn-row">
+              <a href="/products" className="btn btn-dark">
+                View Projects <span className="btn-arrow">→</span>
+              </a>
+            </div>
           </div>
 
-          <div className="research-hero-image">
-            <img src={researchHero} alt="Hybotron Research" />
+          <div className="media res-hero-media" data-reveal style={{ "--reveal-delay": "120ms" }}>
+            <img
+              src={researchHero}
+              alt="Hybotron Research"
+              width="1199"
+              height="685"
+              fetchPriority="high"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ================= RESEARCH PURPOSE ================= */}
+      <section className="section section-dark">
+        <div className="container">
+          <div className="section-head" data-reveal>
+            <span className="eyebrow">Purpose</span>
+            <h2>Research With a Purpose.</h2>
+            <p>
+              At Hybotron, research is focused on understanding problems,
+              exploring possible solutions and transforming useful ideas into
+              practical technologies.
+            </p>
+            <p>
+              We experiment with emerging technologies, investigate new
+              approaches and continuously learn from development and real-world
+              challenges.
+            </p>
           </div>
 
-        </section>
-
-        {/* ================= RESEARCH PURPOSE ================= */}
-        <section className="research-purpose section-container">
-
-          <h2>Research With a Purpose.</h2>
-
-          <p className="section-description">
-            At Hybotron, research is focused on understanding problems,
-            exploring possible solutions and transforming useful ideas into
-            practical technologies.
-            <br />
-            We experiment with emerging technologies, investigate new
-            approaches and continuously learn from development and real-world
-            challenges.
-          </p>
-
-          <div className="research-flow">
-
-            <div className="flow-header">
-              <span>
-                RESEARCH FLOW ARCHITECTURE // SEQUENTIAL TRANSLATION
-              </span>
-
+          <div className="res-flow">
+            <div className="res-flow-header">
+              <span>RESEARCH FLOW ARCHITECTURE // SEQUENTIAL TRANSLATION</span>
               <span>PHASE 01 → 07</span>
             </div>
 
-            <div className="flow-grid">
+            <StepGrid steps={researchFlow} highlight="07" columns={7} dark />
+          </div>
+        </div>
+      </section>
 
-              <FlowCard
-                number="01"
-                title="QUESTION"
-                text="Formulate the core inquiry based on practical human or environmental necessity."
-              />
-
-              <FlowCard
-                number="02"
-                title="UNDERSTAND"
-                text="Analyze underlying problems, physics, algorithms and boundaries."
-              />
-
-              <FlowCard
-                number="03"
-                title="EXPLORE"
-                text="Survey competing technologies, frameworks, research and paradigms."
-              />
-
-              <FlowCard
-                number="04"
-                title="EXPERIMENT"
-                text="Synthesize code, devices, edge inference and lightweight prototypes."
-              />
-
-              <FlowCard
-                number="05"
-                title="BUILD"
-                text="Engineer end-to-end integrated applications and hardware."
-              />
-
-              <FlowCard
-                number="06"
-                title="EVALUATE"
-                text="Rigorously stress-test in controlled physical and real-world conditions."
-              />
-
-              <FlowCard
-                number="07"
-                title="IMPROVE"
-                text="Iterate relentlessly on algorithms, efficiency, reliability and safety."
-                highlight
-              />
-
-            </div>
+      {/* ================= WHAT WE EXPLORE ================= */}
+      <section className="section">
+        <div className="container">
+          <div className="section-head" data-reveal>
+            <span className="eyebrow">Focus Areas</span>
+            <h2>What We Explore</h2>
+            <p>
+              Our research interests span software, intelligent systems,
+              connected devices and technologies designed to solve real-world
+              problems.
+            </p>
           </div>
 
-        </section>
-
-        {/* ================= WHAT WE EXPLORE ================= */}
-        <section className="explore-section section-container">
-
-          <h2>What We Explore</h2>
-
-          <p className="section-description">
-            Our research interests span software, intelligent systems,
-            connected devices and technologies designed to solve real-world
-            problems.
-          </p>
-
-          <div className="explore-grid">
-
-            {explorationCards.map((card) => (
-              <article className="explore-card" key={card.number}>
-
-                <div className="card-icon">◉</div>
-
-                <h3>{card.title}</h3>
-
-                <p>{card.description}</p>
-
-                <div className="tag-list">
+          <div className="grid grid-3">
+            {explorationCards.map((card, index) => (
+              <TechnologyCard
+                key={card.number}
+                number={card.number}
+                title={card.title}
+                description={card.description}
+                delay={(index % 3) * 80}
+              >
+                <ul className="chips res-tags">
                   {card.tags.map((tag) => (
-                    <span key={tag}>{tag}</span>
+                    <li className="chip" key={tag}>
+                      {tag}
+                    </li>
                   ))}
-                </div>
-
-              </article>
+                </ul>
+              </TechnologyCard>
             ))}
+          </div>
+        </div>
+      </section>
 
+      {/* ================= RESEARCH PROJECTS ================= */}
+      <section className="section section-alt">
+        <div className="container">
+          <div className="section-head" data-reveal>
+            <span className="eyebrow">Applied Work</span>
+            <h2>Research That Becomes Technology</h2>
+            <p>
+              Hybotron applies research and engineering concepts to practical
+              projects.
+            </p>
           </div>
 
-        </section>
-
-        {/* ================= RESEARCH PROJECTS ================= */}
-        <section className="projects-section section-container">
-
-          <h2>Research That Becomes Technology</h2>
-
-          <p className="section-description">
-            Hybotron applies research and engineering concepts to practical
-            projects.
-          </p>
-
-          <div className="projects-grid">
-
-            {researchProjects.map((project) => (
-              <article className="project-card" key={project.title}>
-
-                <div className="project-top">
-                  <span>
-                    RESEARCH DOMAIN // {project.domain}
-                  </span>
-
-                  <strong>COMPLETED</strong>
+          <div className="grid grid-2">
+            {researchProjects.map((project, index) => (
+              <article
+                className="res-project"
+                key={project.title}
+                data-reveal
+                style={{ "--reveal-delay": `${(index % 2) * 90}ms` }}
+              >
+                <div className="res-project-top">
+                  <span>RESEARCH DOMAIN // {project.domain}</span>
+                  <strong className="res-status">COMPLETED</strong>
                 </div>
 
                 <h3>{project.title}</h3>
 
-                <div className="project-description">
-
-                  <small>
-                    UNDERLYING RESEARCH CONCEPTS
-                  </small>
-
+                <div className="res-project-concepts">
+                  <small>UNDERLYING RESEARCH CONCEPTS</small>
                   <p>{project.description}</p>
-
                 </div>
 
-                <div className="project-bottom">
-
+                <div className="res-project-bottom">
                   <span>VERIFYING DEPLOYMENT</span>
-
                   <a href="/products">
-                    View Project →
+                    View Project <span aria-hidden="true">→</span>
                   </a>
-
                 </div>
-
               </article>
             ))}
+          </div>
+        </div>
+      </section>
 
+      {/* ================= LIFE & ENVIRONMENT ================= */}
+      <section className="section">
+        <div className="container">
+          <div className="section-head" data-reveal>
+            <span className="eyebrow">Impact</span>
+            <h2>Technology for Life and the Environment.</h2>
+            <p>
+              Hybotron explores technologies that can contribute to protecting
+              people, living beings and the environment.
+            </p>
           </div>
 
-        </section>
-
-        {/* ================= LIFE & ENVIRONMENT ================= */}
-        <section className="life-section section-container">
-
-          <h2>
-            Technology for Life and the Environment.
-          </h2>
-
-          <p className="section-description">
-            Hybotron explores technologies that can contribute to protecting
-            people, living beings and the environment.
-          </p>
-
-          <div className="life-grid">
-
-            {lifeDomains.map((domain) => (
-              <article className="life-card" key={domain.number}>
-
-                <div className="life-card-number">
-                  DOMAIN // {domain.number}
-                </div>
-
+          <div className="grid grid-4">
+            {lifeDomains.map((domain, index) => (
+              <article
+                className="res-life-card"
+                key={domain.number}
+                data-reveal
+                style={{ "--reveal-delay": `${index * 80}ms` }}
+              >
+                <span className="res-life-number">DOMAIN // {domain.number}</span>
                 <h3>{domain.title}</h3>
-
                 <p>{domain.description}</p>
 
                 <ul>
@@ -435,187 +392,63 @@ function Research() {
                     <li key={point}>{point}</li>
                   ))}
                 </ul>
-
               </article>
             ))}
-
           </div>
 
-          <div className="life-statement">
-            <span>“</span>
-
-            These represent Hybotron's foundational research purpose and
+          <blockquote className="res-statement" data-reveal>
+            “These represent Hybotron's foundational research purpose and
             direction. All developments prioritize non-harm and resource
-            stewardship.
+            stewardship.”
+          </blockquote>
+        </div>
+      </section>
 
-            <span>”</span>
+      {/* ================= PRINCIPLES ================= */}
+      <section className="section section-alt">
+        <div className="container">
+          <div className="section-head" data-reveal>
+            <span className="eyebrow">Principles</span>
+            <h2>Our Research Principles</h2>
+            <p>
+              Five non-negotiable guidelines governing every exploration, test
+              bench, and engineering cycle.
+            </p>
           </div>
 
-        </section>
-
-        {/* ================= PRINCIPLES ================= */}
-        <section className="principles-section section-container">
-
-          <h2>Our Research Principles</h2>
-
-          <p className="section-description">
-            Five non-negotiable guidelines governing every exploration, test
-            bench, and engineering cycle.
-          </p>
-
-          <div className="principles-grid">
-
-            {principles.map((principle) => (
-              <article
-                className="principle-card"
+          <div className="res-principles">
+            {principles.map((principle, index) => (
+              <TechnologyCard
                 key={principle.number}
-              >
-
-                <span>{principle.number}</span>
-
-                <h3>{principle.title}</h3>
-
-                <p>{principle.text}</p>
-
-              </article>
+                number={principle.number}
+                title={principle.title}
+                description={principle.text}
+                delay={index * 70}
+              />
             ))}
-
           </div>
+        </div>
+      </section>
 
-        </section>
-
-        {/* ================= CTA ================= */}
-        <section className="research-cta">
-
-          <h2>
-            Have a Problem Worth
-            <br />
-            Researching?
-          </h2>
-
-          <p>
-            Technology begins with a question. If you have a challenging
-            problem, research idea or technology concept, let's explore it.
-          </p>
-
-          <a href="/contact" className="green-button">
-            Start a Conversation
-          </a>
-
-        </section>
-
-      </main>
-
-      {/* ================= FOOTER ================= */}
-      <footer className="site-footer">
-
-        <div className="footer-container">
-
-          <div className="footer-brand">
-
-            <img src={footerLogo} alt="Hybotron" />
-
-            <h3>HYBOTRON</h3>
+      {/* ================= CTA ================= */}
+      <section className="section">
+        <div className="container">
+          <div className="cta-panel" data-reveal>
+            <h2>Have a Problem Worth Researching?</h2>
 
             <p>
-              Protecting Life and the
-              <br />
-              Environment Through
-              <br />
-              Technology.
+              Technology begins with a question. If you have a challenging
+              problem, research idea or technology concept, let's explore it.
             </p>
 
-            <small>© 2026 Hybotron.</small>
-
+            <div className="btn-row">
+              <a href="#contact" className="btn btn-primary">
+                Start a Conversation <span className="btn-arrow">→</span>
+              </a>
+            </div>
           </div>
-
-          <div className="footer-column">
-
-            <h4>Company</h4>
-
-            <a href="/about">About</a>
-            <a href="/technologies">Technologies</a>
-            <a href="#">Research</a>
-            <a href="#careers">Careers</a>
-
-          </div>
-
-          <div className="footer-column">
-
-            <h4>Solutions</h4>
-
-            <a href="/products">Software</a>
-            <a href="/products">Artificial Intelligence</a>
-            <a href="/products">Internet of Things</a>
-            <a href="/products">Automations</a>
-            <a href="/products">UI & UX - Design</a>
-
-          </div>
-
-          <div className="footer-column">
-
-            <h4>Resources</h4>
-
-            <a href="#blog">Blog</a>
-            <a href="#">Research</a>
-            <a href="/products">Projects</a>
-            <a href="#documents">Documentations</a>
-
-          </div>
-
-          <div className="footer-column">
-
-            <h4>Contact</h4>
-
-            <a href="mailto:hybotron.in@gmail.com">
-              Email
-            </a>
-
-            <a href="https://www.linkedin.com/in/hybotron-☆-a559b3424">
-              LinkedIn
-            </a>
-
-            <a href="https://instagram.com/hybotron?dlrf=MTNodjF0a3Brb2U0dg%3D%3D">
-              Instagram
-            </a>
-
-            <a href="https://github.com/Hybotron">
-              GitHub
-            </a>
-
-          </div>
-
         </div>
-
-      </footer>
-
-    </div>
-  );
-}
-
-function FlowCard({
-  number,
-  title,
-  text,
-  highlight,
-}) {
-  return (
-    <div
-      className={`flow-card ${
-        highlight ? "highlight" : ""
-      }`}
-    >
-
-      <span className="flow-number">
-        {number}
-      </span>
-
-      <h3>{title}</h3>
-
-      <p>{text}</p>
-
-      <div className="flow-line" />
-
+      </section>
     </div>
   );
 }
