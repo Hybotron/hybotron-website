@@ -53,9 +53,6 @@ export default function Footer() {
               <span>HYBOTRON</span>
             </a>
             <p>Protecting Life and the Environment Through Technology.</p>
-            <a href="mailto:hybotron.in@gmail.com" className="site-footer-email">
-              hybotron.in@gmail.com
-            </a>
           </div>
 
           {columns.map((column) => (
@@ -78,7 +75,7 @@ export default function Footer() {
         </div>
 
         <div className="site-footer-bottom">
-          <small>© 2026 Hybotron. All rights reserved.</small>
+          <small>2026 Hybotron</small>
           <small>Science • Engineering • Innovation</small>
         </div>
       </div>
