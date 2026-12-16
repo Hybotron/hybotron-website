@@ -211,6 +211,14 @@ function WhoWeAre() {
 
         <div className="about-who-grid">
           <div className="about-who-highlight" data-reveal>
+            <img
+              className="about-who-highlight-logo"
+              src={hybotronLogo}
+              alt=""
+              width="136"
+              height="136"
+              loading="lazy"
+            />
             <p>
               Transforming scientific inquiry and deep engineering into reliable,
               real-world tools that safeguard our shared future.

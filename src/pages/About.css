@@ -80,6 +80,9 @@
 /* ---------- Founded ---------- */
 
 .about-founded-wrap {
+  /* Sits above the (positioned) hero it overlaps, so its rounded top stays visible */
+  position: relative;
+  z-index: 1;
   margin-top: -1rem;
 }
 
@@ -135,7 +138,10 @@
 
 .about-who-highlight {
   display: flex;
-  align-items: flex-end;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 1.5rem;
   min-height: 100%;
   padding: clamp(2rem, 4vw, 3rem);
   border-radius: var(--radius-lg);
@@ -143,6 +149,18 @@
     radial-gradient(500px 280px at 100% 0%, rgba(56, 232, 137, 0.25), transparent 60%),
     var(--ink);
   color: #fff;
+}
+
+/* Official logo above the statement (decorative: brand name is already on the page) */
+.about-who-highlight-logo {
+  align-self: center;
+  width: clamp(96px, 10vw, 136px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 2px rgba(255, 255, 255, 0.85),
+    0 12px 30px -10px rgba(56, 232, 137, 0.45);
 }
 
 .about-who-highlight p {
